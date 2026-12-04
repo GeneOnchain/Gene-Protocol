@@ -2,17 +2,11 @@
 
 **Transparent. Fair. On-chain.**
 
-Gene is a community-first launch platform focused on creating and supporting culturally relevant tokens on Solana.
-
-He believes token launches should be simple, transparent, and verifiable.
+Gene believes the meme-coin culture should be simple, and transparent, in pursuit of adding integrity to these markets.
 
 No hidden insiders.  
 No undisclosed wallets.  
 No deceptive launches.
-
-## How Gene Works
-
-Gene identifies emerging narratives and launches selected tokens with transparent on-chain mechanics.
 
 Official Gene launches document:
 
@@ -45,10 +39,10 @@ Gene is built around an open community of traders, builders, creators, and peopl
 
 **Official links**
 
-https://linktr.ee/genefucks
+https://linktr.ee/geneonchain
 
 ## Disclaimer
 
-Gene launches are experimental crypto assets and involve substantial risk. Nothing published here constitutes financial advice or a guarantee of performance.
+Gene launches are often experimental crypto assets and involve substantial risk. Nothing published here constitutes financial advice or a guarantee of performance.
 
 Always verify information independently and never risk funds you cannot afford to lose.
